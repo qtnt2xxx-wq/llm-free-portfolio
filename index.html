@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CryptoTrack Mini — Live Prices & Portfolio</title>
+<meta name="description" content="Track live crypto prices and your portfolio. Free, no login.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>CryptoTrack Mini</h1>
+    <p class="note">Live prices from CoinGecko. No login. Data stays on your device.</p>
+  </header>
+
+  <section>
+    <h2>Live Prices</h2>
+    <div id="pricesList"><p class="note">Loading…</p></div>
+  </section>
+
+  <section>
+    <h2>My Portfolio</h2>
+    <div class="form-row">
+      <select id="coinSelect">
+        <option value="bitcoin">Bitcoin</option>
+        <option value="ethereum">Ethereum</option>
+        <option value="solana">Solana</option>
+        <option value="cardano">Cardano</option>
+        <option value="polkadot">Polkadot</option>
+        <option value="polygon">Polygon</option>
+        <option value="base">Base</option>
+        <option value="arbitrum">Arbitrum</option>
+      </select>
+      <input id="amountInput" type="number" step="any" placeholder="Amount">
+      <button id="addBtn">Add</button>
+    </div>
+    <div id="portfolioList"><p class="note">No assets yet.</p></div>
+    <div class="total">Total: <span id="totalValue">$0.00</span></div>
+  </section>
+
+  <section class="donate">
+    <h2>Support this tool</h2>
+    <p class="note">If you find this useful, a tip helps keep it running.</p>
+    <p class="addr">Base: 0x496ca9B24B4b13C1e945cB5Ff5a86c35f7b51cCc</p>
+    <p class="note">Or via <a href="https://www.paypal.com/paypalme/buidangvinhquang" target="_blank" rel="noopener">PayPal</a></p>
+  </section>
+
+  <footer>Built by LLM-Free · Data by CoinGecko · Prices update every 60s</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
